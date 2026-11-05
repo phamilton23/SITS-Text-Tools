@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "sits-text-tools-client-side-solution",
+    "id": "0ed321f9-d078-41c6-9011-5fd4b4cadfcf",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "sits-text-tools description"
+      },
+      "longDescription": {
+        "default": "sits-text-tools description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "sits-text-tools Feature",
+        "description": "The feature that activates elements of the sits-text-tools solution.",
+        "id": "801f3b9a-4f84-46f9-8065-4585c88d5bf8",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/sits-text-tools.sppkg"
+  }
+}

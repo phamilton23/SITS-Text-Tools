@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "sits-text-tools-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/sitsTextTools/SitsTextToolsWebPart.js",
+          "manifest": "./src/webparts/sitsTextTools/SitsTextToolsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SitsTextToolsWebPartStrings": "lib/webparts/sitsTextTools/loc/{locale}.js"
+  }
+}

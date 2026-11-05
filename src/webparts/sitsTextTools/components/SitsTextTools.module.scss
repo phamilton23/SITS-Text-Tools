@@ -1,0 +1,61 @@
+.sitsTextTools {
+  padding: 20px;
+  max-width: 1000px;
+
+  h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+  }
+
+  label {
+    display: block;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 6px;
+  }
+}
+
+.description {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.textArea {
+  width: 100%;
+  min-height: 200px;
+  box-sizing: border-box;
+  padding: 10px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.rowCount {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #555;
+}
+
+.buttonGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+
+  button {
+    padding: 8px 14px;
+    border: 1px solid #8a8886;
+    border-radius: 2px;
+    background: #ffffff;
+    cursor: pointer;
+
+    &:hover:not(:disabled) {
+      background: #f3f2f1;
+    }
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: default;
+    }
+  }
+}
