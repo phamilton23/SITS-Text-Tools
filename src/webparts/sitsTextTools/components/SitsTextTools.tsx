@@ -4,15 +4,21 @@ import styles from './SitsTextTools.module.scss';
 import { ISitsTextToolsProps } from './ISitsTextToolsProps';
 
 import {
-  removeBlankRows,
-  removeSpaces,
-  removeDuplicates,
-  quotedCommaList,
   countRows,
+  sitsOrWildcards,
   removeSlashNumber,
   addWildcard,
+  addSemicolons,
+  quotedCommaList,
+  starAndBar,
+  goldSemicolons,
+  eVisionBars,
+  sitsExclusion,
   findDuplicates,
-  sitsOrWildcards
+  removeDuplicates,
+  removeBlankRows,
+  removeSpaces
+  
 } from '../utils/transformations';
 
 const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
@@ -20,6 +26,11 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
   const [output, setOutput] = useState<string>('');
 
   const rowCount = countRows(input);
+
+  const clearInput = (): void => {
+    setInput('');
+    setOutput('');
+  };
 
   const copyOutput = async (): Promise<void> => {
     if (!output) {
@@ -38,9 +49,20 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
         Processing takes place locally in your browser.
       </p>
 
-      <label htmlFor="sitsInput">
-        Input
-      </label>
+      <div className={styles.inputHeader}>
+        <label htmlFor="sitsInput">
+          Input
+        </label>
+
+        <button
+          type="button"
+          className={styles.clearButton}
+          onClick={clearInput}
+          disabled={!input && !output}
+        >
+          Clear
+        </button>
+      </div>
 
       <textarea
         id="sitsInput"
@@ -59,6 +81,7 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
   
   <button
     type="button"
+    className={styles.blueButton}
     onClick={() => setOutput(sitsOrWildcards(input))}
   >
     SITS 'or' Wildcards
@@ -66,6 +89,7 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
 
   <button
     type="button"
+    className={styles.blueButton}
     onClick={() => setOutput(removeSlashNumber(input))}
   >
     Remove /1, /2...
@@ -73,6 +97,7 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
 
   <button
     type="button"
+    className={styles.blueButton}
     onClick={() => setOutput(addWildcard(input))}
   >
     Add /*
@@ -80,13 +105,55 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
 
   <button
     type="button"
-    onClick={() => setOutput(findDuplicates(input))}
+    className={styles.greenButton}
+    onClick={() => setOutput(addSemicolons(input))}
   >
-    Find Duplicates
+    Add Semicolons
+  </button>
+
+  <button
+    type="button"
+    className={styles.greenButton}
+    onClick={() => setOutput(quotedCommaList(input))}
+  >
+    Commas with Quotes
+  </button>
+
+  <button
+    type="button"
+    className={styles.greenButton}
+    onClick={() => setOutput(starAndBar(input))}
+  >
+    Star and Bar
+  </button>
+
+  <button
+    type="button"
+    className={styles.redButton}
+    onClick={() => setOutput(goldSemicolons(input))}
+  >
+    Gold Semicolons
+  </button>
+
+  <button
+    type="button"
+    className={styles.redButton}
+    onClick={() => setOutput(eVisionBars(input))}
+  >
+    eVision Bars
+  </button>
+
+  <button
+    type="button"
+    className={styles.redButton}
+    onClick={() => setOutput(sitsExclusion(input))}
+  >
+    SITS Exclusion
   </button>
   
   <button
     type="button"
+    className={styles.yellowButton}
     onClick={() => setOutput(removeBlankRows(input))}
   >
     Remove Blank Rows
@@ -94,13 +161,15 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
 
   <button
     type="button"
+    className={styles.yellowButton}
     onClick={() => setOutput(removeSpaces(input))}
   >
-    Trim Spaces
+    Remove Spaces
   </button>
 
   <button
     type="button"
+    className={styles.yellowButton}
     onClick={() => setOutput(removeDuplicates(input))}
   >
     Remove Duplicates
@@ -108,10 +177,13 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
 
   <button
     type="button"
-    onClick={() => setOutput(quotedCommaList(input))}
+    className={styles.yellowButton}
+    onClick={() => setOutput(findDuplicates(input))}
   >
-    Quoted Comma List
+    Find Duplicates
   </button>
+
+
 </div>
 
       <label htmlFor="sitsOutput">

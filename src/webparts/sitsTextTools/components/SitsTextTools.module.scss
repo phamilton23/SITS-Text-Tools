@@ -30,6 +30,19 @@
   resize: vertical;
 }
 
+.inputHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 6px;
+
+  label {
+    margin: 0;
+    font-weight: 600;
+  }
+}
+
 .rowCount {
   margin-top: 6px;
   font-size: 13px;
@@ -37,25 +50,66 @@
 }
 
 .buttonGroup {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
   margin-top: 12px;
 
   button {
-    padding: 8px 14px;
-    border: 1px solid #8a8886;
-    border-radius: 2px;
-    background: #ffffff;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 1px;
+    font-weight:400;
+    box-shadow: 5px 5px 7px rgba(230, 217, 217, 0.6);
     cursor: pointer;
 
     &:hover:not(:disabled) {
-      background: #f3f2f1;
+      filter: brightness(90%);
     }
 
     &:disabled {
       opacity: 0.5;
       cursor: default;
     }
+  }
+}
+
+.blueButton {
+  background-color: color-mix(in srgb, #0024C3 50%, white) ;
+  color: black;
+}
+
+.greenButton {
+  background-color: color-mix(in srgb, #00CE9E 50%, white) ;
+  color: #000000;
+}
+
+.redButton {
+  background-color: color-mix(in srgb, #FF4F5C 50%, white) ;
+  color: #000000;
+}
+
+.yellowButton {
+  background-color: color-mix(in srgb, #FDEB37 50%, white) ;
+  color: #000000;
+}
+
+.clearButton {
+  width: 200px;
+  padding: 10px 14px;
+  border: 1px solid #8a8886;
+  border-radius: 1px;
+  font-weight: 400;
+  color: #323130;
+  box-shadow: 5px 5px 7px rgba(230, 217, 217, 0.6);
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    background-color: #f3f2f1;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: default;
   }
 }
