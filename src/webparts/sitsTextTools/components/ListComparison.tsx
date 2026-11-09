@@ -34,7 +34,7 @@ const ListComparison: React.FC = () => {
 
           <textarea
             id="list1"
-            className={styles.textArea}
+            className={`${styles.textArea} ${styles.blueTextArea}`}
             value={list1}
             onChange={(event) => setList1(event.target.value)}
             rows={12}
@@ -49,7 +49,7 @@ const ListComparison: React.FC = () => {
 
           <textarea
             id="list2"
-            className={styles.textArea}
+            className={`${styles.textArea} ${styles.redTextArea}`}
             value={list2}
             onChange={(event) => setList2(event.target.value)}
             rows={12}
@@ -84,7 +84,7 @@ const ListComparison: React.FC = () => {
             </h3>
 
             <textarea
-              className={styles.textArea}
+              className={`${styles.textArea} ${styles.blueTextArea}`}
               value={result.uniqueToList1.join('\n')}
               readOnly
               rows={12}
@@ -97,7 +97,7 @@ const ListComparison: React.FC = () => {
             </h3>
 
             <textarea
-              className={styles.textArea}
+              className={`${styles.textArea} ${styles.greenTextArea}`}
               value={result.shared.join('\n')}
               readOnly
               rows={12}
@@ -110,7 +110,7 @@ const ListComparison: React.FC = () => {
             </h3>
 
             <textarea
-              className={styles.textArea}
+              className={`${styles.textArea} ${styles.redTextArea}`}
               value={result.uniqueToList2.join('\n')}
               readOnly
               rows={12}
