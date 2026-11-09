@@ -108,3 +108,34 @@ export const removeBlankRows = (input: string): string => {
 export const removeSpaces = (input: string): string => {
   return input.replace(/ /g, '');
 };
+
+export interface IListComparisonResult {
+  uniqueToList1: string[];
+  uniqueToList2: string[];
+  shared: string[];
+}
+
+export const compareLists = (
+  list1: string,
+  list2: string
+): IListComparisonResult => {
+  const values1 = getRows(list1)
+    .map(row => row.trim())
+    .filter(row =>row !== '');
+
+  const values2 = getRows(list2)
+    .map(row => row.trim())
+    .filter(row => row !== '');
+
+  const set1 = new Set(values1);
+  const set2 = new Set(values2);
+
+  return {
+    uniqueToList1: Array.from(set1)
+      .filter(value => !set2.has(value)),
+    uniqueToList2: Array.from(set2)
+      .filter(value => !set1.has(value)),
+    shared: Array.from(set1)
+      .filter(value => set2.has(value))
+  };
+};

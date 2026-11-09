@@ -49,6 +49,36 @@
   color: #555;
 }
 
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin: 20px 0;
+  border-bottom: 1px solid #d2d0ce;
+}
+
+.tab,
+.activeTab {
+  padding: 10px 20px;
+  border: none;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab {
+  color: #605e5c;
+
+  &:hover {
+    background-color: #f3f2f1;
+  }
+}
+
+.activeTab { 
+  color: #0024C3;
+  border-bottom-color: #0024C3;
+}
+
 .buttonGroup {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -111,5 +141,44 @@
   &:disabled {
     opacity: 0.5;
     cursor: default;
+  }
+}
+
+.compareInputs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+
+  > div {
+    min-width: 0;
+  }
+}
+
+.compareResults {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+
+  > div {
+    min-width: 0;
+  }
+
+  h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+  }
+}
+
+.compareActions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+@media (max-width: 800px) {
+  .compareInputs,
+  .comapreResults {
+    grid-template-columns: 1fr;
   }
 }
