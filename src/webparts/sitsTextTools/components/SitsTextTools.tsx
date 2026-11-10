@@ -228,8 +228,9 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
             rows={12}
           />
 
-          <div className={styles.buttonGroup}>
+          <div>
             <button
+              className={styles.clearButton}
               type="button"
               onClick={() => void copyOutput()}
               disabled={!output}
