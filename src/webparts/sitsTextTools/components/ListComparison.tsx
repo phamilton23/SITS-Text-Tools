@@ -60,6 +60,7 @@ const ListComparison: React.FC = () => {
 
       <div className={styles.compareActions}>
         <button
+          className={styles.clearButton}
           type="button"
           onClick={compare}
           disabled={!list1 || !list2}
@@ -68,6 +69,7 @@ const ListComparison: React.FC = () => {
         </button>
 
         <button
+          className={styles.clearButton}
           type="button"
           onClick={clear}
           disabled={!list1 && !list2}
