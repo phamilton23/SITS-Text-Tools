@@ -1,77 +1,70 @@
-# sits-text-tools
+# SITS Text Tools
 
-## Summary
+## Overview
 
-Short summary on functionality and used technologies.
+SITS Text Tools is an internally developed SharePoint
+Framework application designed to help Abertay staff
+format and compare lists of text for use in SITS.
 
-[picture of the solution in action, if possible]
-
-## Used SharePoint Framework Version
-
-![version](https://img.shields.io/badge/version-1.24.1-green.svg)
-
-## Applies to
-
-- [SharePoint Framework](https://aka.ms/spfx)
-- [Microsoft 365 tenant](https://docs.microsoft.com/sharepoint/dev/spfx/set-up-your-developer-tenant)
-
-> Get your own free development tenant by subscribing to [Microsoft 365 developer program](http://aka.ms/o365devprogram)
-
-## Prerequisites
-
-> Any special pre-requisites?
-
-## Solution
-
-| Solution    | Author(s)                                               |
-| ----------- | ------------------------------------------------------- |
-| folder name | Author details (name, company, twitter alias with link) |
-
-## Version history
-
-| Version | Date             | Comments        |
-| ------- | ---------------- | --------------- |
-| 1.1     | March 10, 2021   | Update comment  |
-| 1.0     | January 29, 2021 | Initial release |
-
-## Disclaimer
-
-**THIS CODE IS PROVIDED _AS IS_ WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
-
----
-
-## Minimal Path to Awesome
-
-- Clone this repository
-- Ensure that you are at the solution folder
-- in the command-line run:
-  - `npm install -g @rushstack/heft`
-  - `npm install`
-  - `heft start`
-
-> Include any additional steps as needed.
-
-Other build commands can be listed using `heft --help`.
+The application provides an internally controlled
+alternative to the third-party Linebeak website.
 
 ## Features
 
-Description of the extension that expands upon high-level summary above.
+### Text Tools
+- SITS OR Wildcards
+- Remove /1, /2...
+- Add /*
+- Semicolons
+- Commas with Quotes
+- Star and Bar
+- Gold Semicolons
+- eVision Bars
+- SITS Exclusion
+- Remove Blank Rows
+- Remove Spaces
+- Remove Duplicates
+- Find Duplicates
 
-This extension illustrates the following concepts:
+### Compare Lists
+- Identify values unique to List 1
+- Identify values unique to List 2
+- Identify values shared between both lists
 
-- topic 1
-- topic 2
-- topic 3
+## Technology
 
-> Notice that better pictures and documentation will increase the sample usage and the value you are providing for others. Thanks for your submissions advance.
+- SharePoint Framework 1.24.x
+- React
+- TypeScript
+- SCSS
 
-> Share your web part with others through Microsoft 365 Patterns and Practices program to get visibility and exposure. More details on the community, open-source projects and other activities from http://aka.ms/m365pnp.
+## Development
 
-## References
+### Prerequisites
 
-- [Getting started with SharePoint Framework](https://docs.microsoft.com/sharepoint/dev/spfx/set-up-your-developer-tenant)
-- [Building for Microsoft teams](https://docs.microsoft.com/sharepoint/dev/spfx/build-for-teams-overview)
-- [Use Microsoft Graph in your solution](https://docs.microsoft.com/sharepoint/dev/spfx/web-parts/get-started/using-microsoft-graph-apis)
-- [Publish SharePoint Framework applications to the Marketplace](https://docs.microsoft.com/sharepoint/dev/spfx/publish-to-marketplace-overview)
-- [Microsoft 365 Patterns and Practices](https://aka.ms/m365pnp) - Guidance, tooling, samples and open-source controls for your Microsoft 365 development
-- [Heft Documentation](https://heft.rushstack.io/)
+- Node.js 26 LTS
+- Visual Studio Code
+- Git
+- Access to a SharePoint development site
+
+### Running Locally
+
+1. Clone the repository.
+2. Run npm install.
+3. Configure SPFX_SERVE_TENANT_DOMAIN.
+4. Run npm run start.
+5. Open the configured SharePoint development page.
+
+## Security
+
+Text processing occurs locally in the user's browser.
+
+See docs/security.md for further information.
+
+## Deployment
+
+See docs/deployment.md.
+
+## Ownership
+
+Application owner: Phil Hamilton
