@@ -3,7 +3,7 @@
   "solution": {
     "name": "sits-text-tools-client-side-solution",
     "id": "0ed321f9-d078-41c6-9011-5fd4b4cadfcf",
-    "version": "1.0.0.0",
+    "version": "1.0.1.0",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "developer": {
