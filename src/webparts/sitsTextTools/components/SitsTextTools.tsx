@@ -228,7 +228,7 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
             rows={12}
           />
 
-          <div>
+        <div>
             <button
               className={styles.clearButton}
               type="button"
@@ -238,6 +238,7 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
               Copy Output
             </button>
           </div>
+
         </div>
       )}
 
