@@ -62,6 +62,18 @@
   }
 }
 
+.inputFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+
+  .rowCount {
+    margin-top: 0;
+  }
+}
+
 .rowCount {
   margin-top: 6px;
   font-size: 13px;

@@ -1,5 +1,8 @@
 export const getRows = (input: string): string[] => {
-  return input.split(/\r?\n/);
+  return input
+    .split(/-;|-\||\r\n|\r|\n|,|\|/)
+    .map(value => value.trim())
+    .filter(value => value.length > 0);
 };
 
 export const countRows = (input: string): number => {

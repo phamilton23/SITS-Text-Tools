@@ -85,15 +85,6 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
             <label htmlFor="sitsInput">
               Input
             </label>
-
-            <button
-              type="button"
-              className={styles.clearButton}
-              onClick={clearInput}
-              disabled={!input && !output}
-            >
-              Clear
-            </button>
           </div>
 
           <textarea
@@ -105,8 +96,19 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
             rows={12}
           />
 
-          <div className={styles.rowCount}>
-            Rows: {rowCount}
+          <div className={styles.inputFooter}>
+            <div className={styles.rowCount}>
+              Rows: {rowCount}
+            </div>
+
+            <button
+              type="button"
+              className={styles.clearButton}
+              onClick={clearInput}
+              disabled={!input && !output}
+            >
+              Clear Input
+            </button>
           </div>
 
           <div className={styles.buttonGroup}>
@@ -215,29 +217,29 @@ const SitsTextTools: React.FC<ISitsTextToolsProps> = () => {
             </button>
           </div>
 
+          <div className={styles.inputHeader}>
           <label htmlFor="sitsOutput">
             Output
           </label>
 
-          <textarea
-            id="sitsOutput"
-            className={styles.textArea}
-            value={output}
-            readOnly
-            placeholder="Formatted output will appear here..."
-            rows={12}
-          />
+          <button
+            className={styles.clearButton}
+            type="button"
+            onClick={() => void copyOutput()}
+            disabled={!output}
+          >
+            Copy Output
+          </button>
+        </div>
 
-        <div>
-            <button
-              className={styles.clearButton}
-              type="button"
-              onClick={() => void copyOutput()}
-              disabled={!output}
-            >
-              Copy Output
-            </button>
-          </div>
+        <textarea
+          id="sitsOutput"
+          className={styles.textArea}
+          value={output}
+          readOnly
+          placeholder="Formatted output will appear here..."
+          rows={12}
+        />
 
         </div>
       )}
